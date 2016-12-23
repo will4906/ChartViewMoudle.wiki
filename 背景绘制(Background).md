@@ -11,7 +11,7 @@
 
              BgLineInfo bgLineInfo = new BgLineInfo();
 
-    * 详细背景线的参数设置见[BgLineInfo]    (https://github.com/will4906/ChartViewMoudle/wiki/%E8%83%8C%E6%99%AF%E7%BA%BF%E5%8F%82%E6%95%B0(BgLineInfo))。
+    * 详细背景线的参数设置见[BgLineInfo]    (https://github.com/will4906/ChartViewMoudle/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E8%83%8C%E6%99%AF%E7%BA%BF%E7%9A%84%E5%8F%82%E6%95%B0(BgLineInfo))。
 
     * 最后将背景线添加至控件中。
 
