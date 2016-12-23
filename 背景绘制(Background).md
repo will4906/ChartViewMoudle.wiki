@@ -1,12 +1,22 @@
 此章节主要涵盖了关于背景的绘制
 
 ### 背景样式(主要继承了View的方法)
-* `setBackgroundColor(int color);`：设置背景色
-* `setBackground(Drawable drawable);`： 设置背景图片
-* `setBackgroundResource(int resid);`： 设置背景资源
+* `void setBackgroundColor(int color);`：设置背景色
+* `void setBackground(Drawable drawable);`： 设置背景图片
+* `void setBackgroundResource(int resid);`： 设置背景资源
 
 ### 背景线(BgLineInfo)
-欲添加背景线需要先定义一个BgLineInfo，然后对背景线进行描述
+* 自定义背景线
+    * 欲添加背景线需要先定义一个BgLineInfo，然后对背景线进行描述
 
-    BgLineInfo bgLineInfo = new BgLineInfo();
+             BgLineInfo bgLineInfo = new BgLineInfo();
 
+    * 详细背景线的参数设置见[BgLineInfo]    (https://github.com/will4906/ChartViewMoudle/wiki/%E8%83%8C%E6%99%AF%E7%BA%BF%E5%8F%82%E6%95%B0(BgLineInfo))。
+
+    * 最后将背景线添加至控件中。
+
+             lineChartView.addBackgroundLine(bgLineInfo);
+
+* 使用默认背景线(DefaultBgLine)
+
+    * `void useDefaultBackgroundLines(boolean use);`： true使用，false不使用
