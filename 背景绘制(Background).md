@@ -22,3 +22,7 @@
     * `void useDefaultBackgroundLines(boolean use);`： true使用，false不使用
 
     * 详细默认背景线参数设置见[DefaultLineInfo](https://github.com/will4906/ChartViewMoudle/wiki/%E9%BB%98%E8%AE%A4%E8%83%8C%E6%99%AF%E7%BA%BF%E7%9A%84%E5%8F%82%E6%95%B0%E8%AE%BE%E7%BD%AE(DefaultBgLine))
+
+### 坐标轴(AxisInfo)
+坐标轴实例已经在控件中封装完成。用户只需根据坐标轴指定宏定义设定即可，目前只支持二维图形。
+详细参数设定见
