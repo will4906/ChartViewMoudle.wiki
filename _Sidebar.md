@@ -7,3 +7,4 @@
 
 * [画图(Draw Wave)](https://github.com/will4906/ChartViewMoudle/wiki/%E7%94%BB%E5%9B%BE(Draw-Wave))
     * [主线(MainLineInfo)](https://github.com/will4906/ChartViewMoudle/wiki/%E4%B8%BB%E7%BA%BF(MainLineInfo))
+    * [数据(DataPoint)](https://github.com/will4906/ChartViewMoudle/wiki/%E6%95%B0%E6%8D%AE(DataPoint))
