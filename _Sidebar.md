@@ -6,3 +6,4 @@
     * [坐标轴(AxisInfo)](https://github.com/will4906/ChartViewMoudle/wiki/%E5%9D%90%E6%A0%87%E8%BD%B4%E5%8F%82%E6%95%B0(AxisInfo))
 
 * [画图(Draw Wave)](https://github.com/will4906/ChartViewMoudle/wiki/%E7%94%BB%E5%9B%BE(Draw-Wave))
+    * [主线(MainLineInfo)](https://github.com/will4906/ChartViewMoudle/wiki/%E4%B8%BB%E7%BA%BF(MainLineInfo))
