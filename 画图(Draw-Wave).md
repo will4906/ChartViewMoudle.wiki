@@ -8,3 +8,4 @@
 关于主线的各种操作详见[MainLineInfo](https://github.com/will4906/ChartViewMoudle/wiki/%E4%B8%BB%E7%BA%BF(MainLineInfo))。
 
 ## 添加数据
+关于主线上的数据操作详见[DataPoint]()
