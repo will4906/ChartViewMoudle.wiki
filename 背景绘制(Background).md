@@ -26,3 +26,11 @@
 ### 坐标轴(AxisInfo)
 坐标轴实例已经在控件中封装完成。用户只需根据坐标轴指定宏定义设定即可，目前只支持二维图形。
 详细参数设定见[AxisInfo](https://github.com/will4906/ChartViewMoudle/wiki/%E5%9D%90%E6%A0%87%E8%BD%B4%E5%8F%82%E6%95%B0(AxisInfo))
+
+用户可以根据以下函数显示或隐藏坐标
+* `void enableLeftAxis(boolean bHas);`：左边坐标
+* `void enableBottomAxis(boolean bHas);`：底部坐标轴
+* `void enableRightAxis(boolean bHas);`：右边坐标轴
+* `void enableTopAxis(boolean bHas);`：顶部坐标轴
+
+    
